@@ -3,7 +3,7 @@
 - 비회원도 이용 가능
 
 # 🧑‍💻 code
-<details open>
+<details close>
 <summary>hmap.jsp</summary>
 
 ```JAVA
@@ -55,7 +55,7 @@
 
 </details>
 
-<details open>
+<details close>
 <summary>hmap.js</summary>
 
 ```JAVA
@@ -492,7 +492,7 @@ main{
 </details>
 
 #  🎞 view
-<details open>
+<details close>
 <summary>📸Image</summary>
 
 <a href="https://github.com/NohEuijin/project_2/assets/141835418/ddd4e4d6-00eb-46b7-9ee1-a0e8096606c3"> 
@@ -500,7 +500,7 @@ main{
 </a>
 </details>
 
-<details open>
+<details close>
 <summary>📼Media</summary>
   
 <a href="https://github.com/NohEuijin/project_2/assets/141835418/9d4dc574-1eae-4e4b-9448-4d3f86778a0d"> 
