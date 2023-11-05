@@ -1,4 +1,4 @@
-# 프로젝트 이름 : SpringBoot CRUD Community📒
+## 팀명 & 프로젝트 이름 : 오운완💪 ( OWW / OWW-Project )
 
 ## 📚프로젝트 목적
 
