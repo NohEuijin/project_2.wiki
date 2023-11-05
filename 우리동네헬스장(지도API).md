@@ -283,7 +283,7 @@ function removeAllChildNods(el) {
 
 </details>
 
-<details open>
+<details close>
 <summary>hmap.css</summary>
 
 ```JAVA
