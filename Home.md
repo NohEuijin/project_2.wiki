@@ -38,7 +38,7 @@
 
 ## 💡ERD구성
 
-<details open>
+<details close>
 <summary>ERD</summary>
   
 <a href='https://ifh.cc/v-H9Fj40' target='_blank'>
