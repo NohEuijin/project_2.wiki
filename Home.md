@@ -17,22 +17,25 @@
 - **MySQL**
 
 ### 📖목록 WIkI 이동
-<a href=""> 
+<a href="https://github.com/NohEuijin/project_2/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80"> 
 📄메인페이지 WIKI로 이동
 </a><br><br>
-<a href=""> 
+<a href="https://github.com/NohEuijin/project_2/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%E2%80%90%EB%A1%9C%EA%B7%B8%EC%9D%B8"> 
 📄회원가입-로그인 WIKI로 이동
 </a><br><br>
-<a href=""> 
+<a href="https://github.com/NohEuijin/project_2/wiki/%ED%9A%8C%EC%9B%90%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0"> 
+📄마이페이지(회원수정) WIKI로 이동
+</a><br><br>
+<a href="https://github.com/NohEuijin/project_2/wiki/%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4%ED%97%AC%EC%8A%A4%EC%9E%A5(%EC%A7%80%EB%8F%84API)"> 
 📄우리동네헬스장지도(API) WIKI로 이동
 </a><br><br>
-<a href=""> 
+<a href="https://github.com/NohEuijin/project_2/wiki/%EA%B4%80%EB%A6%AC%EC%9E%90(%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC,%EA%B2%8C%EC%8B%9C%EA%B8%80%EA%B4%80%EB%A6%AC)"> 
 📄관리자(회원관리,게시글관리) WIKI로 이동
 </a><br><br>
-<a href=""> 
+<a href="https://github.com/NohEuijin/project_2/wiki/%EA%B4%80%EB%A6%AC%EC%9E%90-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD(%EA%B8%80%EC%93%B0%EA%B8%B0,%EA%B8%80%EC%88%98%EC%A0%95,%EA%B8%80%EC%82%AD%EC%A0%9C)"> 
 📄관리자 공지사항(글쓰기,글수정,글삭제) WIKI로 이동
 </a><br><br>
-<a href=""> 
+<a href="https://github.com/NohEuijin/project_2/wiki/%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90(%EA%B8%80%EC%93%B0%EA%B8%B0,%EA%B8%80%EC%88%98%EC%A0%95,%EA%B8%80%EC%82%AD%EC%A0%9C)"> 
 📄자유게시판(글쓰기,글수정,글삭제) WIKI로 이동
 </a>
 
